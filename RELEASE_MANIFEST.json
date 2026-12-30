@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_clustergnn_model.pth",
+      "run": "fm_clustergnn",
+      "sha256": "b3473bafe987c562020bbc3571c47c4126253e672cf91fe6016f11790641ae83",
+      "mb": 8.2
+    }
+  ]
+}
